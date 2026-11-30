@@ -6,11 +6,11 @@ seals: ["Recipe"]
 tags: ["magic", "recipes"]
 cover: /assets/images/blog/2026061101-capa.webp
 cover_alt: "Caldeirão"
-cover_caption: "Post cover, illustration created from the original photograph."
-cover_source: "AI-generated image from a photograph by Iara Lima (2026)"
+cover_caption: "Post cover, an illustration created based on the original photograph."
+cover_source: "AI-generated image from a photograph of Iara Lima (2026)"
 original: /assets/images/blog/2026061101-original.webp
 original_alt: "Caldeirão."
-original_caption: "Embroidery on raw cotton canvas fabric, in a 10cm circular hoop."
+original_caption: "Embroidery on raw cotton canvas fabric, in a 10cm circular bamboo hoop."
 original_source: "Iara Lima (2026)"
 bordado: true
 fontes:

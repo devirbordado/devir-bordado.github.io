@@ -4,7 +4,15 @@ date: 2026-11-23T02:50:00
 translationKey: "2026112301"
 selos: ["Meraki"]
 tags: ["ciclos", "simbolismo", "Tarô", "transformação"]
-bordado: false
+cover: /assets/images/blog/2026112301-capa.webp
+cover_alt: "Teia de aranha"
+cover_caption: "Capa do post, ilustração criada a partir da fotografia original."
+cover_source: "imagem gerada por IA a partir de fotografia de Iara Lima (2026)"
+original: /assets/images/blog/2026112301-original.webp
+original_alt: "Teia de aranha."
+original_caption: "Bordado em tecido de linho natural e bastidor circular de 13cm."
+original_source: "Iara Lima (2026)"
+bordado: true
 ---
 
 Como já compartilhei por aqui, minha Pallas é retrógrada em Peixes.
@@ -84,3 +92,5 @@ As próprias cartas da mesa me disseram exatamente isso, sem rodeios. Na sequên
 É exatamente isso.
 
 Este texto é Meraki. Escrevo para deixar a você o mesmo conselho que recebi, porque ele foi bom demais para permanecer apenas comigo.
+
+{{< figura src="/assets/images/blog/2026112301-mural.webp" alt="Carta padrões." >}}

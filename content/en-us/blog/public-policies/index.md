@@ -4,7 +4,15 @@ date: 2026-10-03T07:51:00
 translationKey: "2026100301"
 seals: ["Overtone"]
 tags: ["history", "memory", "time"]
-bordado: false
+cover: /assets/images/blog/2026100301-capa.webp
+cover_alt: "Gráfico eleições 2026"
+cover_caption: "Post cover, an illustration created based on the original photograph."
+cover_source: "AI-generated image from a photograph of Iara Lima (2026)"
+original: /assets/images/blog/2026100301-original.webp
+original_alt: "Gráfico eleições 2026."
+original_caption: "Embroidery on natural linen fabric, in a 13cm circular hoop."
+original_source: "Iara Lima (2026)"
+bordado: true
 fontes:
   - "BRASIL. Ministry of Health. Ministério da Saúde amplia diálogo com movimentos sociais na preparação do SUS para impactos do El Niño. 2026. (Suggested reading [here](https://www.gov.br/saude/pt-br/assuntos/noticias-ms/2026/setembro/ministerio-da-saude-amplia-dialogo-com-movimentos-sociais-na-preparacao-do-sus-para-impactos-do-el-nino))"
   - "BRASIL. *Orçamento Cidadão: Projeto de Lei Orçamentária 2026*. Brasília: Ministry of Planning and Budget, 2025. (Suggested reading [here](https://www.gov.br/planejamento/pt-br/assuntos/noticias/2025/setembro/com-previsao-de-superavit-nas-contas-publicas-governo-federal-envia-projeto-de-orcamento-de-2026-ao-congresso/orcamento-cidadao-ploa-2026-v-2.pdf))"

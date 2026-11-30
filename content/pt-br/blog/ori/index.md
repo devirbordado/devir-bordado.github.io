@@ -4,7 +4,15 @@ date: 2026-12-07T02:50:00
 translationKey: "2026120701"
 selos: ["Cosmologias"]
 tags: ["arquétipos", "orixás", "simbolismo", "Umbanda"]
-bordado: false
+cover: /assets/images/blog/2026120701-capa.webp
+cover_alt: "Moça de cabelo borgonha"
+cover_caption: "Capa do post, ilustração criada a partir da fotografia original."
+cover_source: "imagem gerada por IA a partir de fotografia de Iara Lima (2026)"
+original: /assets/images/blog/2026120701-original.webp
+original_alt: "Moça de cabelo borgonha."
+original_caption: "Bordado em tecido de linho natural e bastidor circular de 13cm."
+original_source: "Iara Lima (2026)"
+bordado: true
 fontes:
   - "JAGUN, Márcio de. **Orí**: a cabeça como divindade: história, cultura, filosofia e religiosidade africana. 1. ed. Rio de Janeiro: Litteris Editora., 2015. (Sugestão de livro [aqui](https://www.amazon.com.br/dp/8537402575))"
   - "JUNG, Carl G. et al. O homem e seus símbolos. 2. ed. Rio de Janeiro: Nova Fronteira, 2008. (Sugestão de livro [aqui](https://www.amazon.com.br/Homem-Seus-S%C3%ADmbolos-Carl-Jung/dp/8569809638/ref=asc_df_8569809638?mcid=826cb5e4bfe13a4d88c516241b80c10b&tag=googleshopp00-20&linkCode=df0&hvadid=709856848245&hvpos=&hvnetw=g&hvrand=12585410320663021984&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9100576&hvtargid=pla-655187975458&psc=1&hvocijid=12585410320663021984-8569809638-&hvexpln=0&language=pt_BR))."

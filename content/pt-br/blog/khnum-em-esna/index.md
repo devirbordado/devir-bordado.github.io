@@ -4,7 +4,15 @@ date: 2026-11-08T20:02:46
 translationKey: "2026110801"
 selos: ["Egito"]
 tags: ["história", "ancestralidade", "arqueologia"]
-bordado: false
+cover: /assets/images/blog/2026110801-capa.webp
+cover_alt: "Ovelha"
+cover_caption: "Capa do post, ilustração criada a partir da fotografia original."
+cover_source: "imagem gerada por IA a partir de fotografia de Iara Lima (2026)"
+original: /assets/images/blog/2026110801-original.webp
+original_alt: "Ovelha."
+original_caption: "Bordado em tecido de linho natural e bastidor circular de 13cm."
+original_source: "Iara Lima (2026)"
+bordado: true
 fontes:
   - "**AMERICAN RESEARCH CENTER IN EGYPT (ARCE)**. **Conservation of the Temple of Esna**. Alexandria: ARCE, 2026. (Sugestão de leitura [aqui](https://arce.org/project/conservation-of-the-temple-of-esna/))"
   - "**CELESTIAL reliefs depicting the heavens uncovered in the Temple of Esna**. Beijing: UNESCO-HIST, 23 mar. 2023. (Sugestão de leitura [aqui](https://www.unesco-hist.org/index.php?r=en/article/info&id=1720))"

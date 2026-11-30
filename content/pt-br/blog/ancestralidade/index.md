@@ -4,7 +4,15 @@ date: 2026-10-11T07:50:00
 translationKey: "2026101101"
 selos: ["Cosmologias"]
 tags: ["ancestralidade", "colonização", "cosmologia indígena", "diáspora africana"]
-bordado: false
+cover: /assets/images/blog/2026101101-capa.webp
+cover_alt: "Mãos e fio"
+cover_caption: "Capa do post, ilustração criada a partir da fotografia original."
+cover_source: "imagem gerada por IA a partir de fotografia de Iara Lima (2026)"
+original: /assets/images/blog/2026101101-original.webp
+original_alt: "Mãos e fio."
+original_caption: "Bordado em tecido de linho natural e bastidor circular de 13cm."
+original_source: "Iara Lima (2026)"
+bordado: true
 fontes:
   - "DA SILVA GOMES, Francisca Cibele. DIÁSPORA AFRICANA: : RESISTÊNCIA, SOBREVIVÊNCIA E RESSIGNIFICAÇÃO DOS SENTIDOS NO CATIVEIRO TROPICAL. Horizontes Históricos, *\\[S. l.\\]*, v. 5, n. 2, p. 109–131, 2023. (Sugestão de leitura [aqui](https://periodicos.ufs.br/HORIZONTES/article/view/18453))"
   - "SILVÉRIO, Valter Roberto et al. “Diáspora africana”: caminhando entre genealogias, abrindo novos horizontes / “African Diaspora”: walking between genealogies, opening new horizons. **Contemporânea – Revista de Sociologia da UFSCar**, \\[S. l.\\], v. 10, n. 3, p. 877-902, set./dez. 2020. (Sugestão de leitura [aqui](https://www.contemporanea.ufscar.br/index.php/contemporanea/article/view/1023))"

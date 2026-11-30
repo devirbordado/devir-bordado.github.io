@@ -4,7 +4,15 @@ date: 2026-04-22T19:30:00
 translationKey: "2026042201"
 selos: ["Entrelinhas"]
 tags: ["ciclos", "lua", "Ouroboros", "serpente", "simbolismo"]
-bordado: false
+cover: /assets/images/blog/2026042201-capa.webp
+cover_alt: "Luas"
+cover_caption: "Capa do post, ilustração criada a partir da fotografia original."
+cover_source: "imagem gerada por IA a partir de fotografia de Iara Lima (2026)"
+original: /assets/images/blog/2026042201-original.webp
+original_alt: "Luas."
+original_caption: "Bordado em tecido de linho natural e bastidor circular de 13cm."
+original_source: "Iara Lima (2026)"
+bordado: true
 fontes:
   - "Blog da Mandala Lunar ([Aqui](https://www.mandalalunar.com.br/blog/))"
   - "PRIETO, Claudiney. **Wicca**: a religião da Deusa. 1. ed. rev. e ampl. São Paulo: Alfabeto, 2011. (Sugestão de livro [aqui](https://www.amazon.com.br/Wicca-Religi%C3%A3o-Deusa-Claudiney-Prieto/dp/8598736465/ref=asc_df_8598736465?mcid=6d9494452c2739368e9e46ba19363650&tag=googleshopp00-20&linkCode=df0&hvadid=709857900465&hvpos=&hvnetw=g&hvrand=13013414008002423685&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9211588&hvtargid=pla-811187027881&psc=1&hvocijid=13013414008002423685-8598736465-&hvexpln=0&language=pt_BR))"

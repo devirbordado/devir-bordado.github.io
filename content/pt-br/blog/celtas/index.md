@@ -4,7 +4,15 @@ date: 2026-07-02T10:29:00
 translationKey: "2026070201"
 selos: ["Celtas"]
 tags: ["arqueologia", "colonização", "memória"]
-bordado: false
+cover: /assets/images/blog/2026070201-capa.webp
+cover_alt: "Triskle"
+cover_caption: "Capa do post, ilustração criada a partir da fotografia original."
+cover_source: "imagem gerada por IA a partir de fotografia de Iara Lima (2026)"
+original: /assets/images/blog/2026070201-original.webp
+original_alt: "Triskle."
+original_caption: "Bordado em tecido de linho natural e bastidor circular de 13cm."
+original_source: "Iara Lima (2026)"
+bordado: true
 fontes:
   - "AVILA, Marina (org.). **Os Melhores Contos de Fadas Celtas**. Rio de Janeiro: DarkSide Books; São Caetano do Sul: Wish, 2020. 336 p. (Sugestão de livro [aqui](https://www.darksidebooks.com.br/contos-de-fadas-celtas--brinde-exclusivo-43655/p?idsku=1773851523&gad_source=1&gad_campaignid=21614833409&gbraid=0AAAAADdgVMW0JnXwxflHjmy7l8dh84mK0&gclid=CjwKCAjwl97RBhBWEiwAa9rbXc1pW0fhDD-a3CfvWNz6YLZ1A2Q_FWoMSjg3YnGsg6D79AYUVJvndRoCd8MQAvD_BwE))"
   - "BLANC, Claudio. **O Grande Livro da Mitologia Celta e Nórdica**. São Paulo: Camelot, 2021. (Sugestão de livro [aqui](https://www.amazon.com.br/Grande-Livro-Mitologia-Celta-N%C3%B3rdica/dp/6587817912/ref=asc_df_6587817912?mcid=c141fb79bbdf3feca46e4a04a6b17e16&tag=googleshopp00-20&linkCode=df0&hvadid=709883381890&hvpos=&hvnetw=g&hvrand=3241705936931180497&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9198088&hvtargid=pla-1596818401109&psc=1&hvocijid=3241705936931180497-6587817912-&hvexpln=0&language=pt_BR))"

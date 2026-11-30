@@ -4,7 +4,15 @@ date: 2026-07-24T09:55:00
 translationKey: "2026072401"
 seals: ["Overtone"]
 tags: ["Information Science", ​​"journals", "Library Science", "research", "science communication"]
-bordado: false
+cover: /assets/images/blog/2026072401-capa.webp
+cover_alt: "Moça lendo"
+cover_caption: "Post cover, an illustration created based on the original photograph."
+cover_source: "AI-generated image from a photograph of Iara Lima (2026)"
+original: /assets/images/blog/2026072401-original.webp
+original_alt: "Moça lendo."
+original_caption: "Embroidery on natural linen fabric, in a 13cm circular hoop."
+original_source: "Iara Lima (2026)"
+bordado: true
 fontes:
   - "ATLAS. Anunciando o Atlas Eon 100. 2024. ([Here](https://www.atlasbase.com/))"
   - "MOSTAFA, Solange Puntel; CRUZ, Denise Vianna Nunes. Patchwork como princípio de produção e organização do conhecimento. *DataGramaZero*, v. 12, n. 1, 2011. (Suggested reading [here](https://brapci.inf.br/v/7288))"

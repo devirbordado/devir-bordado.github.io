@@ -4,7 +4,15 @@ date: 2026-11-23T02:50:00
 translationKey: "2026112301"
 seals: ["Meraki"]
 tags: ["cycles", "symbolism", "Tarot", "transformation"]
-bordado: false
+cover: /assets/images/blog/2026112301-capa.webp
+cover_alt: "Teia de aranha"
+cover_caption: "Post cover, an illustration created based on the original photograph."
+cover_source: "AI-generated image from a photograph of Iara Lima (2026)"
+original: /assets/images/blog/2026112301-original.webp
+original_alt: "Teia de aranha."
+original_caption: "Embroidery on natural linen fabric, in a 13cm circular hoop."
+original_source: "Iara Lima (2026)"
+bordado: true
 ---
 
 As I have already shared here, my Pallas is retrograde in Pisces.
@@ -84,3 +92,5 @@ The very cards of the spread told me exactly this, without beating around the bu
 That is exactly it.
 
 This text is Meraki. I write to leave you the same advice I received, because it was too good to remain only with me.
+
+{{< figura src="/assets/images/blog/2026112301-mural.webp" alt="Carta padrões." >}}

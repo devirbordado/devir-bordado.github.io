@@ -4,7 +4,15 @@ date: 2026-09-14T07:50:00
 translationKey: "2026091401"
 selos: ["Meraki"]
 tags: ["ciclos", "música", "tempo"]
-bordado: false
+cover: /assets/images/blog/2026091401-capa.webp
+cover_alt: "Moça prendendo o cabelo"
+cover_caption: "Capa do post, ilustração criada a partir da fotografia original."
+cover_source: "imagem gerada por IA a partir de fotografia de Iara Lima (2026)"
+original: /assets/images/blog/2026091401-original.webp
+original_alt: "Moça prendendo o cabelo."
+original_caption: "Bordado em tecido de linho natural e bastidor circular de 13cm."
+original_source: "Iara Lima (2026)"
+bordado: true
 ---
 
 *“Essa canção é por você  

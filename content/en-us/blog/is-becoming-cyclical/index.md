@@ -4,7 +4,15 @@ date: 2026-04-22T20:30:00
 translationKey: "2026042201"
 seals: ["Overtone"]
 tags: ["cycles", "moon", "Ouroboros", "serpent", "symbolism"]
-bordado: false
+cover: /assets/images/blog/2026042201-capa.webp
+cover_alt: "Luas"
+cover_caption: "Post cover, an illustration created based on the original photograph."
+cover_source: "AI-generated image from a photograph of Iara Lima (2026)"
+original: /assets/images/blog/2026042201-original.webp
+original_alt: "Luas."
+original_caption: "Embroidery on natural linen fabric, in a 13cm circular hoop."
+original_source: "Iara Lima (2026)"
+bordado: true
 fontes:
   - "Mandala Lunar Blog ([Here](https://www.mandalalunar.com.br/blog/))"
   - "PRIETO, Claudiney. *Wicca: a religião da Deusa*. 1. ed. rev. e ampl. São Paulo: Alfabeto, 2011. (Suggested book [here](https://www.amazon.com.br/Wicca-Religi%C3%A3o-Deusa-Claudiney-Prieto/dp/8598736465/ref=asc_df_8598736465?mcid=6d9494452c2739368e9e46ba19363650&tag=googleshopp00-20&linkCode=df0&hvadid=709857900465&hvpos=&hvnetw=g&hvrand=13013414008002423685&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9211588&hvtargid=pla-811187027881&psc=1&hvocijid=13013414008002423685-8598736465-&hvexpln=0&language=pt_BR))"

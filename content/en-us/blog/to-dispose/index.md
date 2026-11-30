@@ -4,7 +4,15 @@ date: 2026-09-14T07:51:00
 translationKey: "2026091401"
 seals: ["Meraki"]
 tags: ["cycles", "music", "time"]
-bordado: false
+cover: /assets/images/blog/2026091401-capa.webp
+cover_alt: "Moça prendendo o cabelo"
+cover_caption: "Post cover, an illustration created based on the original photograph."
+cover_source: "AI-generated image from a photograph of Iara Lima (2026)"
+original: /assets/images/blog/2026091401-original.webp
+original_alt: "Moça prendendo o cabelo."
+original_caption: "Embroidery on natural linen fabric, in a 13cm circular hoop."
+original_source: "Iara Lima (2026)"
+bordado: true
 ---
 
 *“Essa canção é por você* – (This song is for you) 

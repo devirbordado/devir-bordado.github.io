@@ -4,7 +4,15 @@ date: 2026-11-08T20:03:00
 translationKey: "2026110801"
 seals: ["Egypt"]
 tags: ["history", "ancestry", "archaeology"]
-bordado: false
+cover: /assets/images/blog/2026110801-capa.webp
+cover_alt: "Ovelha"
+cover_caption: "Post cover, an illustration created based on the original photograph."
+cover_source: "AI-generated image from a photograph of Iara Lima (2026)"
+original: /assets/images/blog/2026110801-original.webp
+original_alt: "Ovelha."
+original_caption: "Embroidery on natural linen fabric, in a 13cm circular hoop."
+original_source: "Iara Lima (2026)"
+bordado: true
 fontes:
   - "AMERICAN RESEARCH CENTER IN EGYPT (ARCE). *Conservation of the Temple of Esna*. Alexandria: ARCE, 2026. (Suggested reading [here](https://arce.org/project/conservation-of-the-temple-of-esna/))"
   - "CELESTIAL reliefs depicting the heavens uncovered in the Temple of Esna. Beijing: UNESCO-HIST, Mar. 23, 2023. (Suggested reading [here](https://www.unesco-hist.org/index.php?r=en/article/info&id=1720))"

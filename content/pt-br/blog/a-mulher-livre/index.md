@@ -4,7 +4,15 @@ date: 2026-11-30T02:50:00
 translationKey: "2026113001"
 selos: ["Meraki"]
 tags: ["feminismo", "Hécate", "Lilith", "música", "orixás"]
-bordado: false
+cover: /assets/images/blog/2026113001-capa.webp
+cover_alt: "Moça de cabelo lilás"
+cover_caption: "Capa do post, ilustração criada a partir da fotografia original."
+cover_source: "imagem gerada por IA a partir de fotografia de Iara Lima (2026)"
+original: /assets/images/blog/2026113001-original.webp
+original_alt: "Moça de cabelo lilás."
+original_caption: "Bordado em tecido de linho natural e bastidor circular de 13cm."
+original_source: "Iara Lima (2026)"
+bordado: true
 fontes:
   - "Conheça Gimena Romero ([Aqui](https://www.estudiogimenaromero.com/))"
   - "Conheça Rosana Paulino ([Aqui](https://www.rosanapaulino.com.br/))"

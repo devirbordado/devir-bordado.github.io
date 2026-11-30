@@ -4,7 +4,15 @@ date: 2026-10-18T07:50:00
 translationKey: "2026101801"
 selos: ["Cosmologias"]
 tags: ["ancestralidade", "diáspora africana", "história", "memória"]
-bordado: false
+cover: /assets/images/blog/2026101801-capa.webp
+cover_alt: "Panela com coração na fumaça"
+cover_caption: "Capa do post, ilustração criada a partir da fotografia original."
+cover_source: "imagem gerada por IA a partir de fotografia de Iara Lima (2026)"
+original: /assets/images/blog/2026101801-original.webp
+original_alt: "Panela com coração na fumaça."
+original_caption: "Bordado em tecido de linho natural e bastidor circular de 13cm."
+original_source: "Iara Lima (2026)"
+bordado: true
 fontes:
   - "BOLINHO de Chuva: herança culinária da vovó. Sampi, \\[S. l.\\], 23 jan. 2021. ([Aqui](https://sampi.net.br/ovale/noticias/628287/viver/2021/01/bolinho-de-chuva-heranca-culinaria-da-vovo))"
   - "CASCUDO, Luís da Câmara. **História da alimentação no Brasil**. 3. ed. São Paulo: Global, 2011. (Sugestão de livro [aqui](https://www.amazon.com.br/Hist%C3%B3ria-Alimenta%C3%A7%C3%A3o-Brasil-C%C3%A2mara-Cascudo/dp/8526015834))"
