@@ -4,7 +4,15 @@ date: 2026-12-14T02:50:00
 translationKey: "2026121401"
 selos: ["Cosmologias"]
 tags: ["arquétipos", "orixás"]
-bordado: false
+cover: /assets/images/blog/2026121401-capa.webp
+cover_alt: "Saudações"
+cover_caption: "Capa do post, ilustração criada a partir da fotografia original."
+cover_source: "imagem gerada por IA a partir de fotografia de Iara Lima (2026)"
+original: /assets/images/blog/2026121401-original.webp
+original_alt: "Saudações."
+original_caption: "Bordado em tecido de algodão e bastidor circular de bamboo de 10cm."
+original_source: "Iara Lima (2026)"
+bordado: true
 fontes:
   - "CANAL, Renata. Transtorno de personalidade borderline: uma aproximação a partir do itã de Nanã e Obaluaê. **Self – Revista do Instituto Junguiano de São Paulo**, *\\[S. l.\\]*, v. 9, p. e007, 2024. (Sugestão de leitura [aqui](https://self.ijusp.org.br/self/article/view/204?articlesBySimilarityPage=3))"
   - "JUNG, Carl G. et al. O homem e seus símbolos. 2. ed. Rio de Janeiro: Nova Fronteira, 2008. (Sugestão de livro [aqui](https://www.amazon.com.br/dp/8569809638))."

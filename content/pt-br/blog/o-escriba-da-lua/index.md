@@ -4,7 +4,15 @@ date: 2026-05-27T19:30:00
 translationKey: "2026052701"
 selos: ["Egito"]
 tags: ["ciclos", "lua", "simbolismo", "Thoth"]
-bordado: false
+cover: /assets/images/blog/2026052701-capa.webp
+cover_alt: "Lua mística lilas"
+cover_caption: "Capa do post, ilustração criada a partir da fotografia original."
+cover_source: "imagem gerada por IA a partir de fotografia de Iara Lima (2026)"
+original: /assets/images/blog/2026052701-original.webp
+original_alt: "Lua mística lilas."
+original_caption: "Bordado em tecido de algodão e bastidor circular de bamboo de 10cm."
+original_source: "Iara Lima (2026)"
+bordado: true
 fontes:
   - "Foi usado o tarô RWS (Rider-Waite-Smith), criado por Arthur Edward Waite em 1909 e ilustrado por Pamela Colman Smith. Popularmente conhecido por ser o conjunto de cartas mais usado para os iniciantes."
   - "BELAUNDE, Luisa Elvira. El recuerdo de luna: género, sangre y memoria entre los pueblos amazónicos. **Revista de Antropología**, \\[S. l.\\], n. 8, mar. 2021. (Sugestão de leitura [aqui](https://www.researchgate.net/publication/350027113_Belaunde_Luisa_Elvira_El_recuerdo_de_luna_genero_sangre_y_memoria_entre_los_pueblos_amazonicos))"

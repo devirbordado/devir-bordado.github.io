@@ -4,7 +4,15 @@ date: 2026-12-14T02:50:00
 translationKey: "2026121401"
 seals: ["Cosmologies"]
 tags: ["archetypes", "orishas"]
-bordado: false
+cover: /assets/images/blog/2026121401-capa.webp
+cover_alt: "Saudações"
+cover_caption: "Post cover, illustration created from the original photograph."
+cover_source: "AI-generated image from a photograph by Iara Lima (2026)"
+original: /assets/images/blog/2026121401-original.webp
+original_alt: "Saudações."
+original_caption: "Embroidered on cotton fabric in a 10cm circular bamboo hoop."
+original_source: "Iara Lima (2026)"
+bordado: true
 fontes:
   - "CANAL, Renata. Transtorno de personalidade borderline: uma aproximação a partir do itã de Nanã e Obaluaê. *Self – Revista do Instituto Junguiano de São Paulo*, \\[S. l.\\], v. 9, p. e007, 2024. (Suggested reading [here](https://self.ijusp.org.br/self/article/view/204?articlesBySimilarityPage=3))"
   - "Jung, C. G. (2012). Man and his symbols (Edição Kindle). Dell.. (Suggested book [here](https://www.amazon.com.br/dp/B006V3E2MC))."

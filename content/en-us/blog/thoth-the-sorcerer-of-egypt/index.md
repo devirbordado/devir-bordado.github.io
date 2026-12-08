@@ -4,7 +4,15 @@ date: 2026-05-03T20:51:00
 translationKey: "2026050301"
 seals: ["Egypt"]
 tags: ["hermeticism", "magic", "Thoth"]
-bordado: false
+cover: /assets/images/blog/2026050301-capa.webp
+cover_alt: "Lua e sol"
+cover_caption: "Post cover, illustration created from the original photograph."
+cover_source: "AI-generated image from a photograph by Iara Lima (2026)"
+original: /assets/images/blog/2026050301-original.webp
+original_alt: "Lua e sol."
+original_caption: "Embroidered on cotton fabric in a 10cm circular bamboo hoop."
+original_source: "Iara Lima (2026)"
+bordado: true
 fontes:
   - "RITNER, Robert Kriech. *The Mechanics of Ancient Egyptian Magical Practice*. Chicago: The Oriental Institute of the University of Chicago, 1993. (Suggested reading [here](https://share.google/f99DaprxchTU2jQiR))"
 ---

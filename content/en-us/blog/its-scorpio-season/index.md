@@ -4,7 +4,15 @@ date: 2026-10-25T14:32:12
 translationKey: "2026102501"
 seals: ["Cosmologies"]
 tags: ["astrology", "astronomy", "indigenous cosmology"]
-bordado: false
+cover: /assets/images/blog/2026102501-capa.webp
+cover_alt: "Constelação"
+cover_caption: "Post cover, illustration created from the original photograph."
+cover_source: "AI-generated image from a photograph by Iara Lima (2026)"
+original: /assets/images/blog/2026102501-original.webp
+original_alt: "Constelação."
+original_caption: "Embroidered on cotton fabric in a 10cm circular bamboo hoop."
+original_source: "Iara Lima (2026)"
+bordado: true
 fontes:
   - "AFONSO, Germano Bruno et al. A constelação do escorpião na mitologia indígena. *Ciência Hoje*, v. 47, p. 40-45, 2011. (Suggested reading [here](https://pindorama.art.br/file/16745escorpiao.pdf))"
   - "DITTZ, Roberta Moreira. *Astronomia e astrologia: a construção do conhecimento do cosmos*. 2021. 93 f. Undergraduate Thesis (Bachelor’s in Astronomy) – Observatório do Valongo, Universidade Federal do Rio de Janeiro, Rio de Janeiro, 2021. (Suggested reading [here](https://pantheon.ufrj.br/handle/11422/17555))"

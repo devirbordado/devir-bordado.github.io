@@ -4,7 +4,15 @@ date: 2026-06-23T09:29:00
 translationKey: "2026062301"
 selos: ["Meraki"]
 tags: []
-bordado: false
+cover: /assets/images/blog/2026062301-capa.webp
+cover_alt: "Dois coelhos e Lua"
+cover_caption: "Capa do post, ilustração criada a partir da fotografia original."
+cover_source: "imagem gerada por IA a partir de fotografia de Iara Lima (2026)"
+original: /assets/images/blog/2026062301-original.webp
+original_alt: "Dois coelhos e Lua."
+original_caption: "Bordado em tecido de algodão e bastidor circular de bamboo de 10cm."
+original_source: "Iara Lima (2026)"
+bordado: true
 fontes:
   - "Donnie Darko, 2001. Direção de Richard Kelly. Sugestão de filme [aqui](https://www.primevideo.com/dp/amzn1.dv.gti.ed2f0874-99d1-4533-a6a6-388478aff923?ref_=atv_cf_strg_wb)"
   - "Alice no país das maravilhas, 2010. Direção de Tim Burton. Sugestão de filme [aqui](https://www.disneyplus.com/pt-br/commerce/welcome-back)"

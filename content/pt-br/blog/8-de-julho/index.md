@@ -4,7 +4,15 @@ date: 2026-07-08T10:32:00
 translationKey: "2026070801"
 selos: ["Entrelinhas"]
 tags: ["Biblioteconomia", "Ciência da Informação", "divulgação científica", "periódicos", "pesquisa"]
-bordado: false
+cover: /assets/images/blog/2026070801-capa.webp
+cover_alt: "Átomo"
+cover_caption: "Capa do post, ilustração criada a partir da fotografia original."
+cover_source: "imagem gerada por IA a partir de fotografia de Iara Lima (2026)"
+original: /assets/images/blog/2026070801-original.webp
+original_alt: "Átomo."
+original_caption: "Bordado em tecido de algodão e bastidor circular de bamboo de 10cm."
+original_source: "Iara Lima (2026)"
+bordado: true
 fontes:
   - "LOPEZ, André Porto Ancona; CAMARGO, Ana Maria de Almeida. As razões e os sentidos: finalidades da produção documental e interpretação de conteúdos na organização arquivística de documentos imagéticos. 2001. (Sugestão de leitura [aqui](https://repositorio.usp.br/item/001130386))"
   - "MARCUSSI, Elaine; DO ESPÍRITO SANTO, Sílvia Maria. Vila Tibério: um patrimônio da cidade em transformação. Documentação fotográfica e a Organização da Informação a partir do acervo do Jornal da Vila de Ribeirão Preto–a memória mensal de uma cidade. **InCID: Revista de Ciência da Informação e Documentação**, v. 2, n. 2, p. 189-207, 2011. (Sugestão de leitura [aqui](https://www.researchgate.net/profile/Elaine-Marcussi/publication/274502390_Vila_Tiberio_um_patrimonio_da_cidade_em_transformacao_Documentacao_fotografica_e_a_Organizacao_da_Informacao_a_partir_do_acervo_do_Jornal_da_Vila_de_Ribeirao_Preto_-_a_memoria_mensal_de_uma_cidade/links/64243fdd315dfb4cceb86d95/Vila-Tiberio-um-patrimonio-da-cidade-em-transformacao-Documentacao-fotografica-e-a-Organizacao-da-Informacao-a-partir-do-acervo-do-Jornal-da-Vila-de-Ribeirao-Preto-a-memoria-mensal-de-uma-cidade.pdf?__cf_chl_f_tk=oIKSNTUdFrrkX3NdZHo83dpFGBHHJx3HsBKsaPIjxxE-1782920451-1.0.1.1-kYmJQ.qqeF6aM86wIviWof0EPljaowYhp1xBKX.CU5s))"

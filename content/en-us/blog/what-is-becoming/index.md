@@ -4,7 +4,15 @@ date: 2026-04-20T19:59:00
 translationKey: "2026042001"
 seals: ["Overtone"]
 tags: ["becoming", "transformation"]
-bordado: false
+cover: /assets/images/blog/2026042001-capa.webp
+cover_alt: "Spiral de estrelas"
+cover_caption: "Post cover, illustration created from the original photograph."
+cover_source: "AI-generated image from a photograph by Iara Lima (2026)"
+original: /assets/images/blog/2026042001-original.webp
+original_alt: "Spiral de estrelas."
+original_caption: "Embroidered on cotton fabric in a 10cm circular bamboo hoop."
+original_source: "Iara Lima (2026)"
+bordado: true
 fontes:
   - "**CINTRA, Fernanda do Nascimento; MESQUITA, Cristiane Ferreira.** Design, embroidery and resistance: between Zuzu Angel and Linhas de Sampa. *DAPesquisa*, Florianópolis, v. 16, p. 01–26, 2021. (Suggested reading [here](https://periodicos.udesc.br/index.php/dapesquisa/article/view/19386))"
   - "**GIL, Maria Celina.** Swords and needles: relations between embroidery and war. *dObra\\[s\\] – revista da Associação Brasileira de Estudos de Pesquisas em Moda*, \\[S. l.\\], v. 18, n. 45, p. 70–90, 2025. (Suggested reading [here](https://dobras.emnuvens.com.br/dobras/article/view/1958))"

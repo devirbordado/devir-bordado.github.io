@@ -4,7 +4,15 @@ date: 2026-04-26T19:30:00
 translationKey: "2026042601"
 selos: ["Egito"]
 tags: ["cosmologia indígena", "devir", "Hórus", "simbolismo"]
-bordado: false
+cover: /assets/images/blog/2026042601-capa.webp
+cover_alt: "Lua e olho"
+cover_caption: "Capa do post, ilustração criada a partir da fotografia original."
+cover_source: "imagem gerada por IA a partir de fotografia de Iara Lima (2026)"
+original: /assets/images/blog/2026042601-original.webp
+original_alt: "Lua e olho."
+original_caption: "Bordado em tecido de algodão e bastidor circular de bamboo de 10cm."
+original_source: "Iara Lima (2026)"
+bordado: true
 fontes:
   - "CASCUDO, Luís da Câmara. Dicionário do folclore brasileiro. 12. ed. São Paulo: Global, 2012. (Sugestão de livro [aqui](https://www.amazon.com.br/Dicion%C3%A1rio-Folclore-Brasileiro-C%C3%A2mara-Cascudo/dp/8526015079))"
   - "PINCH, Geraldine. **Egyptian Mythology**: A Guide to the Gods, Goddesses, and Traditions of Ancient Egypt. Oxford: Oxford University Press, 2004. (Sugestão de livro [aqui](https://www.amazon.com.br/Egyptian-Mythology-Goddesses-Traditions-Ancient/dp/0195170245))"

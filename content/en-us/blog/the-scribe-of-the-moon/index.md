@@ -4,7 +4,15 @@ date: 2026-05-27T21:55:00
 translationKey: "2026052701"
 seals: ["Egypt"]
 tags: ["cycles", "moon", "symbolism", "Thoth"]
-bordado: false
+cover: /assets/images/blog/2026052701-capa.webp
+cover_alt: "Lua mística lilas"
+cover_caption: "Post cover, illustration created from the original photograph."
+cover_source: "AI-generated image from a photograph by Iara Lima (2026)"
+original: /assets/images/blog/2026052701-original.webp
+original_alt: "Lua mística lilas."
+original_caption: "Embroidered on cotton fabric in a 10cm circular bamboo hoop."
+original_source: "Iara Lima (2026)"
+bordado: true
 fontes:
   - "BELAUNDE, Luisa Elvira. El recuerdo de luna: género, sangre y memoria entre los pueblos amazónicos. *Revista de Antropología*, \\[S. l.\\], n. 8, mar. 2021. (Suggested reading [here](https://www.researchgate.net/publication/350027113_Belaunde_Luisa_Elvira_El_recuerdo_de_luna_genero_sangre_y_memoria_entre_los_pueblos_amazonicos))"
   - "PINCH, Geraldine. *Egyptian Mythology: A Guide to the Gods, Goddesses, and Traditions of Ancient Egypt*. Oxford: Oxford University Press, 2004. (Suggested book [here](https://www.amazon.com.br/Egyptian-Mythology-Goddesses-Traditions-Ancient/dp/0195170245))"

@@ -4,7 +4,15 @@ date: 2026-04-20T04:05:35
 translationKey: "2026042001"
 selos: ["Entrelinhas"]
 tags: ["devir", "transformação"]
-bordado: false
+cover: /assets/images/blog/2026042001-capa.webp
+cover_alt: "Spiral de estrelas"
+cover_caption: "Capa do post, ilustração criada a partir da fotografia original."
+cover_source: "imagem gerada por IA a partir de fotografia de Iara Lima (2026)"
+original: /assets/images/blog/2026042001-original.webp
+original_alt: "Spiral de estrelas."
+original_caption: "Bordado em tecido de algodão e bastidor circular de bamboo de 10cm."
+original_source: "Iara Lima (2026)"
+bordado: true
 fontes:
   - "CINTRA, Fernanda do Nascimento; MESQUITA, Cristiane Ferreira. Design, bordado e resistência: entre Zuzu Angel e Linhas de Sampa . **DAPesquisa**, Florianópolis, v. 16, p. 01–26, 2021. (Sugestão de leitura [aqui](https://periodicos.udesc.br/index.php/dapesquisa/article/view/19386))"
   - "GIL, Maria Celina. Espadas e agulhas: relações entre o bordado e a guerra. **dObra\\[s\\] – revista da Associação Brasileira de Estudos de Pesquisas em Moda**, *\\[S. l.\\]*, v. 18, n. 45, p. 70–90, 2025. (Sugestão de leitura [aqui](https://dobras.emnuvens.com.br/dobras/article/view/1958))"
