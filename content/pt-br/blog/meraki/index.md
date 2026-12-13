@@ -4,7 +4,15 @@ date: 2026-06-30T10:02:00
 translationKey: "2026063001"
 selos: ["Meraki"]
 tags: ["Grécia", "meraki"]
-bordado: false
+cover: /assets/images/blog/2026063001-capa.webp
+cover_alt: "Padrão em vagonite azul"
+cover_caption: "Capa do post, ilustração criada a partir da fotografia original."
+cover_source: "imagem gerada por IA a partir de fotografia de Iara Lima (2026)"
+original: /assets/images/blog/2026063001-original.webp
+original_alt: "Padrão em vagonite azul."
+original_caption: "Bordado em tecido de etamine e bastidor circular de 10cm."
+original_source: "Iara Lima (2026)"
+bordado: true
 ---
 
 Quem estudou Biblioteconomia sabe que classificar nunca é uma tarefa simples. E eu estava com um problema de classificação que me recordou as aulas sobre Paul Otlet.

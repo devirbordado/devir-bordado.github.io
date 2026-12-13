@@ -4,7 +4,15 @@ date: 2026-12-31T02:50:00
 translationKey: "2026123101"
 selos: ["Meraki"]
 tags: ["bordado", "memória", "simbolismo"]
-bordado: false
+cover: /assets/images/blog/2026123101-capa.webp
+cover_alt: "Avesso"
+cover_caption: "Capa do post, ilustração criada a partir da fotografia original."
+cover_source: "imagem gerada por IA a partir de fotografia de Iara Lima (2026)"
+original: /assets/images/blog/2026123101-original.webp
+original_alt: "Avesso."
+original_caption: "Avesso de bordado em tecido de algodão cru e bastidor circular de 10cm."
+original_source: "Iara Lima (2026)"
+bordado: true
 ---
 
 Revisitando minha memória da exposição *Avesso do avesso*, de Julian Campos, realizada no Museu de Arte de Ribeirão Preto em 2024, alguns pensamentos me conduziram a este texto.

@@ -4,7 +4,15 @@ date: 2026-06-30T20:20:00
 translationKey: "2026063001"
 seals: ["Meraki"]
 tags: ["Greece", "meraki"]
-bordado: false
+cover: /assets/images/blog/2026063001-capa.webp
+cover_alt: "Padrão em vagonite azul"
+cover_caption: "Post cover, an illustration created based on the original photograph."
+cover_source: "AI-generated image based on a photograph by Iara Lima (2026)"
+original: /assets/images/blog/2026063001-original.webp
+original_alt: "Padrão em vagonite azul."
+original_caption: "Embroidery on etamine fabric, in a 10cm circular hoop."
+original_source: "Iara Lima (2026)"
+bordado: true
 ---
 
 Anyone who has studied Library Science knows that classifying is never a simple task. And I had a classification problem that reminded me of my lessons on Paul Otlet.

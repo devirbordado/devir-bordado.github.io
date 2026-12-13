@@ -4,7 +4,15 @@ date: 2026-09-10T07:50:00
 translationKey: "2026091001"
 selos: ["Entrelinhas"]
 tags: ["Ciência da Informação", "divulgação científica", "história", "tecnologia"]
-bordado: false
+cover: /assets/images/blog/2026091001-capa.webp
+cover_alt: "Padrão em vagonite acqua"
+cover_caption: "Capa do post, ilustração criada a partir da fotografia original."
+cover_source: "imagem gerada por IA a partir de fotografia de Iara Lima (2026)"
+original: /assets/images/blog/2026091001-original.webp
+original_alt: "Padrão em vagonite acqua."
+original_caption: "Bordado em tecido de etamine e bastidor circular de 10cm."
+original_source: "Iara Lima (2026)"
+bordado: true
 fontes:
   - "COMPUTER HISTORY MUSEUM. **1953: Whirlwind computer debuts core memory**. 2026. ([Aqui](https://www.computerhistory.org/storageengine/whirlwind-computer-debuts-core-memory/) e [aqui](https://www.computerhistory.org/revolution/memory-storage/8/253?utm))"
   - "Jay W. Forrester, “Digital Information Storage in Three Dimensions Using Magnetic Cores”, Journal of Applied Physics, vol. 22, n. 1, 1951, p. 44–48 (Sugestão de leitura [aqui](https://pubs.aip.org/aip/jap/article-abstract/22/1/44/159896/Digital-Information-Storage-in-Three-Dimensions?redirectedFrom=fulltext))"

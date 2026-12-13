@@ -4,7 +4,15 @@ date: 2026-12-31T02:50:00
 translationKey: "2026123101"
 seals: ["Meraki"]
 tags: ["embroidery", "memory", "symbolism"]
-bordado: false
+cover: /assets/images/blog/2026123101-capa.webp
+cover_alt: "Avesso"
+cover_caption: "Capa do post, ilustração criada a partir da fotografia original."
+cover_source: "AI-generated image based on a photograph by Iara Lima (2026)"
+original: /assets/images/blog/2026123101-original.webp
+original_alt: "Avesso."
+original_caption: "Back side of an embroidery piece on unbleached cotton fabric, in a 10cm circular hoop."
+original_source: "Iara Lima (2026)"
+bordado: true
 ---
 
 Revisiting my memory of the exhibition *Avesso do avesso*(Reverse of the Reverse), by Julian Campos, held at the Ribeirão Preto Museum of Art in 2024, some thoughts led me to this text.
