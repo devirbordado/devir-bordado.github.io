@@ -14,7 +14,9 @@ original_caption: "Bordado em tecido de algodão cru e bastidor circular de bamb
 original_source: "Iara Lima (2026)"
 bordado: true
 fontes:
+  - "CANAL NOSTALGIA. **O Brasil antes de 1500**: a história que você nunca aprendeu. YouTube, 14 abr. 2025. (Sugestão de vídeo [aqui](https://www.youtube.com/watch?v=ZUt_OO_C4Eo))"
   - "CLEMENT, C. R. et al. Domesticação das paisagens amazônicas. Estudos Avançados, v. 38, n. 112, p. 55–72, 29 nov. 2024. (Sugestão de leitura [aqui](https://www.scielo.br/j/ea/a/Q3LpjhXd8RrrCjxxrW86KfR/?lang=pt))"
+  - "KATER, Thiago. **O Brasil antes de 1500**: material de apoio. Direção de Felipe Castanhari. [S. l.]: Canal Nostalgia; Instituto Alana; Maria Farinha Filmes, 2025. 42 p. (Sugestão de leitura [aqui](https://drive.google.com/file/d/1n9kQqhMX_KlwBrWUURple1oOQv-Y6uMb/view))"
   - "SILVA, C. A. N. DA. Transformações culturais na Amazônia durante o holoceno médio: contextualização do surgimento das terras pretas a partir da indústria lítica do Sítio Garbin (RO). Laranjeiras: Universidade Federal de Sergipe, 15 abr. 2020. (Sugestão de leitura [aqui](https://ri.ufs.br/handle/riufs/13521))"
   - "SUPERINTERESSANTE. Por que é proibido se aproximar de povos indígenas isolados? **Superinteressante**, São Paulo, 19 abr. 2025. (Sugestão de leitura [aqui](https://super.abril.com.br/sociedade/por-que-e-proibido-se-aproximar-de-povos-indigenas-isolados/))"
 ---
@@ -24,6 +26,8 @@ Quando a gente pensa na Amazônia, o que vem à mente?
 Mata fechada. Árvores gigantes. Uma natureza intocada, distante da presença humana.
 
 Durante muito tempo foi assim que aprendemos a imaginar a maior floresta tropical do planeta. Mas a arqueologia, a ecologia e a antropologia vêm mostrando que essa imagem está incompleta.
+
+Cheguei a essa história por um documentário do Canal Nostalgia e por uma edição da Superinteressante que recebi na mesma época, com os povos isolados na capa.
 
 A Amazônia continua sendo um dos lugares mais biodiversos do mundo. Ocupa cerca de sete milhões de quilômetros quadrados, dos quais aproximadamente 60% estão em território brasileiro. Seus rios apresentam diferentes características, suas chuvas moldam o ritmo da vida e milhares de espécies dividem esse imenso mosaico de florestas.
 
@@ -37,7 +41,7 @@ São solos extremamente férteis, ricos em matéria orgânica, carvão, fragment
 
 Não foi um acaso da natureza.
 
-Foi tecnologia.
+Foi fruto do conhecimento dos povos originários que viviam ali.
 
 Outro exemplo está nas plantas que fazem parte da nossa alimentação. A mandioca, a pupunha, o cacau, diferentes variedades de pimentas, o abacaxi, a castanha-da-amazônia e diversas outras espécies passaram por processos de seleção e domesticação realizados por povos indígenas muito antes da colonização europeia.
 

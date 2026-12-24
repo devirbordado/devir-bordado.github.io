@@ -7,7 +7,7 @@ tags: ["leitura", "livro", "materialidade", "romance"]
 cover: /assets/images/blog/2027021201-capa.webp
 cover_alt: "Capa de livro"
 cover_caption: "Capa do post, ilustração criada a partir da fotografia original."
-cover_source: "imagem gerada por IA a partir de fotografia de Iara Lima (2027)"
+cover_source: "montagem digital feita com IA a partir de fotografia de Iara Lima (2027)"
 original: /assets/images/blog/2027021201-original.webp
 original_alt: "Capa de livro."
 original_caption: "Capa original da 10ª edição do livro impresso pela editora Record em 2017."

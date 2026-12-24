@@ -7,7 +7,7 @@ tags: ["reading", "book", "materiality", "novel"]
 cover: /assets/images/blog/2027021201-capa.webp
 cover_alt: "Book cover"
 cover_caption: "Post cover, illustration created from the original photograph."
-cover_source: "AI-generated image from a photograph by Iara Lima (2027)"
+cover_source: "digital montage made with AI from a photograph by Iara Lima (2027)"
 original: /assets/images/blog/2027021201-original.webp
 original_alt: "Book cover."
 original_caption: "Original cover of the 10th Brazilian edition of the book, published by Editora Record in 2017."

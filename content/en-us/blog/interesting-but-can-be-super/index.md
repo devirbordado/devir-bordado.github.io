@@ -7,7 +7,7 @@ tags: ["reading", "magazine", "materiality"]
 cover: /assets/images/blog/2027012901-capa.webp
 cover_alt: "Super magazines"
 cover_caption: "Post cover, illustration created from the original photograph."
-cover_source: "AI-generated image from a photograph by Iara Lima (2027)"
+cover_source: "digital montage made with AI from a photograph by Iara Lima (2027)"
 original: /assets/images/blog/2027012901-original.webp
 original_alt: "Super magazines."
 original_caption: "Private collection of magazines."

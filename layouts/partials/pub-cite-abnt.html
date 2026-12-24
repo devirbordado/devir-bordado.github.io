@@ -11,6 +11,7 @@
 {{ $names }}. {{ $full }}.
 {{- if eq .Params.modelo_abnt "evento" }} In: {{ .Params.evento }}, {{ .Params.edicao }}., {{ $y }}, {{ .Params.local }}. Anais [...]. {{ .Params.local }}: {{ .Params.editora }}, {{ $y }}.
 {{- else if eq .Params.modelo_abnt "trabalho" }}{{ with $a.adv }}{{ $o := index . 0 }} {{ index $p.roles $o.role }}: {{ $o.given }} {{ $o.family }}.{{ end }} {{ $y }}. {{ .Params.grau }} – {{ .Params.instituicao }}, {{ .Params.local }}, {{ $y }}.
+{{- else if eq .Params.modelo_abnt "periodico" }} {{ .Params.periodico }}, {{ .Params.local | default "[S. l.]" }}{{ with .Params.volume }}, v. {{ . }}{{ end }}{{ with .Params.numero }}, n. {{ . }}{{ end }}{{ with .Params.paginas }}, p. {{ . }}{{ end }}, {{ $y }}.
 {{- else if eq .Params.modelo_abnt "documento" }} [S. l.]: {{ .Params.editora }}, {{ $y }}.
 {{- else }} {{ .Params.editora }}, {{ $y }}.
 {{- end }}

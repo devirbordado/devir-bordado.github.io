@@ -1,4 +1,4 @@
 ---
 title: "Overtone"
-description: "Texts that inhabit the boundary between academic research, science communication, and personal experience—where writing begins even before the manuscript itself."
+description: "Texts that begin with a theme, not with a reading, to say what lies between the lines. The sources come in as a complement."
 ---

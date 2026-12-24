@@ -7,7 +7,7 @@ tags: ["leitura", "revista", "materialidade"]
 cover: /assets/images/blog/2027012901-capa.webp
 cover_alt: "Revistas Super"
 cover_caption: "Capa do post, ilustração criada a partir da fotografia original."
-cover_source: "imagem gerada por IA a partir de fotografia de Iara Lima (2027)"
+cover_source: "montagem digital feita com IA a partir de fotografia de Iara Lima (2027)"
 original: /assets/images/blog/2027012901-original.webp
 original_alt: "Revistas Super."
 original_caption: "Coleção particular de revistas."

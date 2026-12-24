@@ -3,5 +3,5 @@
 {{- $names := partial "pub-apa-authors.html" .Params.authors -}}
 {{- $full := .Title -}}{{- with .Params.subtitle -}}{{- $full = printf "%s: %s" $.Title . -}}{{- end -}}
 {{- $d := cond (.Params.apa_data_completa | default false) (.Date.Format "2006, January 2") (printf "%d" .Date.Year) -}}
-{{ $names }} ({{ $d }}). {{ $full }}{{ with .Params.apa_versao }} ({{ . }}){{ end }}. {{ with .Params.apa_editora }}{{ . }}. {{ end }}https://doi.org/{{ .Params.doi }}
+{{ $names }} ({{ $d }}). {{ $full }}{{ with .Params.apa_versao }} ({{ . }}){{ end }}. {{ if eq .Params.modelo_abnt "periodico" }}{{ .Params.periodico }}{{ with .Params.volume }}, {{ . }}{{ end }}{{ with .Params.numero }}({{ . }}){{ end }}{{ with .Params.paginas }}, {{ . }}{{ end }}. {{ else }}{{ with .Params.apa_editora }}{{ . }}. {{ end }}{{ end }}https://doi.org/{{ .Params.doi }}
 {{- end -}}
